@@ -1,5 +1,6 @@
 // Checks that the shipped font cannot silently replace a supported character with a missing glyph.
-import { openSync } from "fontkit";
+import { readFileSync } from "node:fs";
+import { create } from "fontkit";
 import { expect, it } from "vitest";
 
 const BASIC_LATIN_START = 0x20;
@@ -9,8 +10,8 @@ const LATIN_EXTENDED_END = 0x1_7f;
 const SOFT_HYPHEN = 0xad;
 
 it("contains each supported character in the committed font", () => {
-  const font = openSync(
-    new URL("../assets/Inter-Bold.ttf", import.meta.url).pathname
+  const font = create(
+    readFileSync(new URL("../assets/Inter-Bold.ttf", import.meta.url))
   );
   if (!("hasGlyphForCodePoint" in font)) {
     throw new Error(
