@@ -1,7 +1,8 @@
 // Checks plugin registration and consumer compatibility, then wires native icon updates.
 import { createRequire } from "node:module";
 import { resolve } from "node:path";
-import { type ExportedConfig, withDangerousMod } from "expo/config-plugins";
+import type { ExportedConfig } from "expo/config-plugins";
+import { withDangerousMod } from "expo/config-plugins";
 import { satisfies } from "semver";
 import { peerDependencies } from "../../package.json";
 import { resolveTokens } from "../options/index";

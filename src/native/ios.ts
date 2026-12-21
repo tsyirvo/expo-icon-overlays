@@ -1,6 +1,7 @@
 // Discovers the PNG icons or the copied Icon Composer folder that Expo generated for iOS.
 import { basename, extname, join } from "node:path";
-import { type ExportedConfig, IOSConfig } from "expo/config-plugins";
+import type { ExportedConfig } from "expo/config-plugins";
+import { IOSConfig } from "expo/config-plugins";
 import type { IconTarget } from "./targets";
 
 export function findIosIconTargets(

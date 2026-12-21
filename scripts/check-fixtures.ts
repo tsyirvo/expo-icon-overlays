@@ -80,11 +80,7 @@ const SUITE_ROOT = await mkdtemp(join(tmpdir(), "icon-overlays-fixtures-"));
 console.log(`Fixture directory: ${SUITE_ROOT} (Expo ${EXPO_VERSION})`);
 
 type Setup =
-  | "single"
-  | "appearances"
-  | "adaptive"
-  | "monochrome"
-  | "icon-folder";
+  "single" | "appearances" | "adaptive" | "monochrome" | "icon-folder";
 type Mode = "absent" | "active" | "disabled" | "empty" | "duplicate";
 type Files = Map<string, Buffer>;
 

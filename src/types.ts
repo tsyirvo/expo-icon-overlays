@@ -27,8 +27,4 @@ export interface ParsedOptions {
 }
 
 export type Surface =
-  | "square"
-  | "square-tinted"
-  | "round"
-  | "adaptive-foreground"
-  | "monochrome";
+  "square" | "square-tinted" | "round" | "adaptive-foreground" | "monochrome";

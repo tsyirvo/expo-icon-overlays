@@ -1,5 +1,5 @@
 {
-  "$schema": "https://biomejs.dev/schemas/2.6.3/schema.json",
+  "$schema": "https://biomejs.dev/schemas/2.6.11/schema.json",
   "extends": ["ultracite/biome/core"],
   "vcs": { "enabled": true, "clientKind": "git", "useIgnoreFile": true },
   "files": {
@@ -11,6 +11,8 @@
       "!.release-please-manifest.json"
     ]
   },
+  // Release Please writes CHANGELOG.md in a style that this formatter rejects.
+  "markdown": { "formatter": { "enabled": false } },
   "linter": {
     "rules": {
       "complexity": { "noExcessiveCognitiveComplexity": "error" },

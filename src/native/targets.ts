@@ -2,11 +2,8 @@
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { dirname } from "node:path";
 import type { Overlay, Surface } from "../types";
-import {
-  createIconFolderWrites,
-  type FileWrite,
-  type IconFolderTarget,
-} from "./icon-folder";
+import type { FileWrite, IconFolderTarget } from "./icon-folder";
+import { createIconFolderWrites } from "./icon-folder";
 
 interface PngIconTarget {
   kind: "png";
